@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GOXL960121MBCNXR04
+GOXL960121MBCNXR04
